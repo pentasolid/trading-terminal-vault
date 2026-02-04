@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Vault data (NEVER commit!)
+**/vaults/
+**/*.vault
+**/vault-data.json
+
+# Master passwords (NEVER commit!)
+**/passwords.txt
+**/master-passwords.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+.nyc_output/
+
+# Runtime
+pids/
+*.pid
+*.seed
+
+# Browser storage (for testing)
+**/indexeddb/

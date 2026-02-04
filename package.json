@@ -1,0 +1,36 @@
+{
+  "name": "@trading-terminal/vault",
+  "version": "1.0.0",
+  "description": "Encrypted vault for secure API key storage with client-side encryption",
+  "type": "module",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
+  },
+  "keywords": [
+    "trading",
+    "cryptocurrency",
+    "vault",
+    "encryption",
+    "security",
+    "aes-256-gcm",
+    "pbkdf2",
+    "api-keys",
+    "zero-knowledge"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
